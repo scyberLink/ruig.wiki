@@ -102,8 +102,8 @@ Welcome to RUIG’s **Google Summer of Code** (GSoC) Contributor Guide! 🎉 Thi
 
 ## ✅ **Getting Started with RUIG**
 Before applying, **familiarize yourself with RUIG**:
-1. **Read the [[RUIG README](https://github.com/scyberLink/ruig/blob/main/README.md)](https://github.com/scyberLink/ruig/blob/main/README.md)** to understand the project’s mission.
-2. **Check out our GSoC Project Ideas List**: [[GSoC Ideas](https://github.com/scyberLink/ruig/wiki/GSoC-Ideas)](https://github.com/scyberLink/ruig/wiki/GSoC-Ideas)
+1. **Read the [RUIG README](https://github.com/scyberLink/ruig/blob/main/README.md)** to understand the project’s mission.
+2. **Check out our GSoC Project Ideas List**: [GSoC Ideas](https://github.com/scyberLink/ruig/wiki/GSoC-Ideas-List)
 3. **Set up RUIG locally** by following the installation guide.
 4. **Join the RUIG community** and introduce yourself!
 
