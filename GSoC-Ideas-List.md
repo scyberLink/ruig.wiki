@@ -145,8 +145,6 @@ TBD | JavaScript Performance Optimization | TBD
 <h2>💡 <strong>Final Thoughts</strong></h2>
 <p>RUIG is an <strong>exciting, cutting-edge project</strong> that allows developers to <strong>design &amp; generate real-world UI</strong> directly in the browser. If you’re passionate about <strong>frontend development, web tooling, or open-source projects</strong>, we’d love to have you on board!</p>
 <p>👉 <strong>Apply Now &amp; Build the Future of Web UI Development with RUIG!</strong> 🚀</p>
-<hr>
-<p>This document provides a <strong>clear, persuasive, and structured</strong> roadmap for prospective contributors. You can add it to your <strong>GitHub Wiki</strong> or <strong>repo (<code inline="">GSoC-Ideas.md</code>)</strong>. Let me know if you need any modifications! 🚀</p></body></html>Here's a structured **GSoC Ideas List** document for RUIG. You can create a **GitHub Wiki page** or a **Markdown file (`GSoC-Ideas.md`)** in your repository with this content.  
 
 ---
 
