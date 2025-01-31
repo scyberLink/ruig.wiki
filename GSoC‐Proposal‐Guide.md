@@ -1,5 +1,4 @@
-<html><head></head><body><p>Here's a <strong>Contributor Proposal &amp; Communication Guide</strong> for RUIG's GSoC participation. You can add it as a <strong>GitHub Wiki page</strong> or a <strong>Markdown file (<code inline="">GSoC-Contributor-Guide.md</code>)</strong> in your repository.</p>
-<hr>
+<html><head></head><body>
 <h1>📜 <strong>Google Summer of Code (GSoC) Contributor Guide - RUIG</strong></h1>
 <p>Welcome to RUIG’s <strong>Google Summer of Code</strong> (GSoC) Contributor Guide! 🎉 This document outlines <strong>how to write a strong proposal</strong>, communicate effectively with mentors, and maximize your chances of getting selected.</p>
 <hr>
