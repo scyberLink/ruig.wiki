@@ -120,7 +120,7 @@ If you're interested in working with RUIG during GSoC, follow these steps:
 ### ✅ **1. Explore RUIG**  
 - Visit the repo: [https://github.com/scyberLink/ruig](https://github.com/scyberLink/ruig)  
 - Read the [official documentation](https://github.com/scyberLink/ruig/blob/main/README.md)
-- Try the latest **RUIG Demo (TBD)**  
+- See prototype demo: [https://scyberlink.github.io/ruig/](https://scyberlink.github.io/ruig/)  
 
 ### ✅ **2. Join Our Community**  
 - **Element:** _[Matrix](https://matrix.to/#/#ruig:matrix.org)_  
