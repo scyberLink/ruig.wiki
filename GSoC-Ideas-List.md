@@ -119,7 +119,7 @@ If you're interested in working with RUIG during GSoC, follow these steps:
 
 ### ✅ **1. Explore RUIG**  
 - Visit the repo: [https://github.com/scyberLink/ruig](https://github.com/scyberLink/ruig)  
-- Read the [[official documentation](https://github.com/scyberLink/ruig/blob/main/README.md)](https://github.com/scyberLink/ruig/blob/main/README.md)  
+- Read the [official documentation](https://github.com/scyberLink/ruig/blob/main/README.md)
 - Try the latest **RUIG Demo (TBD)**  
 
 ### ✅ **2. Join Our Community**  
@@ -142,8 +142,8 @@ Our team of mentors will provide **guidance, code reviews, and regular check-ins
 
 | Mentor Name  | Expertise  | GitHub  |  
 |--------------|-----------|---------|  
-| Emmanuel Paul  | Full-Stack Development, WebAssembly, React | [[@scansio](https://github.com/scansio)](https://github.com/scansio) |  
-| Jennifer Binke Adeyemi | JavaScript Performance Optimization | [[@jebiad](https://github.com/jebiad)](https://github.com/jebiad) |  
+| Emmanuel Paul  | Full-Stack Development, WebAssembly, React | [@scansio](https://github.com/scansio) |  
+| Jennifer Binke Adeyemi | JavaScript Performance Optimization | [@jebiad](https://github.com/jebiad) |  
 
 ---
 
